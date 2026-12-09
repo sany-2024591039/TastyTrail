@@ -1,0 +1,6 @@
+Alternative if PowerShell setup is not usable:
+1. In a separate parent directory run: flutter create --platforms=android tasty_trail
+2. Copy the supplied lib, assets, test, pubspec.yaml, README.md and EXPLAIN.md into that newly generated folder (replace existing files; remove the default test/widget_test.dart).
+3. In android/app/src/main/AndroidManifest.xml change android:label="tasty_trail" to android:label="TastyTrail".
+4. Before <application, add <uses-permission android:name="android.permission.INTERNET" />
+5. Run flutter pub get, flutter analyze, flutter test, and flutter run with an emulator open.
