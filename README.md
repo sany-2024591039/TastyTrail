@@ -38,7 +38,9 @@ Random meal, area filter, light/dark theme switch, YouTube video link, pull-to-r
 `widgets/common.dart`: reusable image, meal row, error and empty-state widgets.
 
 ## Screenshots
-Replace this section with at least three real emulator screenshots (Home, Search, Detail or Favorites) before submitting.
+| Home | Recipe Details | Profile |
+| :---: | :---: | :---: |
+| <img src="screenshots/home.png" width="220"> | <img src="screenshots/details.png" width="220"> | <img src="screenshots/profile.png" width="220"> |
 
 ## Before submission
 Replace YOUR NAME and YOUR ID in this README and `lib/screens/about_screen.dart`, and replace `assets/profile.png` with your own photo in PNG format. Record your actual Flutter version, run the app, test all features including offline errors and favorites after restart, and add real screenshots. Build and commit your own changes as you learn each part; do not fabricate a commit history. Test from a fresh clone.
